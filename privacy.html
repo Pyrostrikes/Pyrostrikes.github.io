@@ -12,7 +12,7 @@
 <h1>Privacy Policy</h1>
 <p class="meta">Effective date: 3 December 2026 · Last updated: 31 December 2026</p>
 
-<p>MS Channel Tools (Google Cloud project "ms-analytics-connector", Meta app "MS Analytics Reader") is a private tool run by one person, Mitree Siribunjongsak ("we"), to manage our own YouTube channels and Facebook Pages. It is not offered to the public and no one else can sign in to it. <strong>MS Channel Tools uses YouTube API Services.</strong> This policy explains what data the tool reads, why, where it is kept, who it is shared with, and how to have it deleted. We are the data controller for this data.</p>
+<p>MS Channel Tools is a set of two separate private programs run by one person, Mitree Siribunjongsak ("we"), to manage our own YouTube channels and Facebook Pages: a statistics and comments program (Google Cloud project "ms-analytics-connector", Meta app "MS Analytics Reader") and a video upload program (Google Cloud project "ms-clip-tools"). It is not offered to the public and no one else can sign in to it. <strong>MS Channel Tools uses YouTube API Services.</strong> This policy explains what data the tool reads, why, where it is kept, who it is shared with, and how to have it deleted. We are the data controller for this data.</p>
 
 <h2>1. Data we access</h2>
 <h3>Google / YouTube (only for channels we own)</h3>
@@ -20,6 +20,7 @@
 <li><strong>YouTube Analytics (read-only)</strong>, scope <code>yt-analytics.readonly</code>: views, watch time, subscribers and similar numbers for our own videos.</li>
 <li><strong>YouTube channel and video data (read-only)</strong>, scope <code>youtube.readonly</code>: titles, publish dates and IDs of our own videos.</li>
 <li><strong>Comments on our own videos</strong>, scope <code>youtube.force-ssl</code>: we read public comments left on our videos and post replies to them. A reply is posted only after we have read and approved it.</li>
+<li><strong>Uploading and managing our own videos</strong>, scope <code>youtube.force-ssl</code>: we upload our own video files as private, fill in their title, description, cover and captions, set a publishing time, and read these values back to check them. Nothing is uploaded or scheduled until we have confirmed it.</li>
 </ul>
 <h3>Facebook (only for Pages we manage)</h3>
 <ul>
@@ -32,6 +33,7 @@
 <ul>
 <li>Analytics numbers: to measure how our own videos and posts perform.</li>
 <li>Comments: to draft a short reply. Drafts are written with the help of an AI service (see section 4). Every reply is read and approved by us before it is posted, and we can edit or drop any draft. Risky topics (legal, medical, royal institution, abuse, real criminal cases) are not answered by the tool.</li>
+<li>Our own videos: to upload them, fill in their details, schedule them and check the result. These files and details contain no data about commenters or viewers.</li>
 <li>Legal basis: our legitimate interest in replying to public comments on our own channels and Pages (Thailand PDPA section 24(5); EU/UK GDPR Article 6(1)(f)). You can object at any time (section 6).</li>
 <li>We never hide or delete comments with this tool, never send messages to commenters, never use the data for advertising, profiling or automated decisions about people, and never sell or rent it.</li>
 </ul>
@@ -45,12 +47,14 @@
 <li><strong>Facebook comment data</strong> is kept for no more than 90 days, then moved to the computer's recycle bin, which is emptied automatically within a further 30 days.</li>
 <li>A short record that a reply was posted (date and a one-way code made from the comment ID, without any comment text or name) is kept so the tool does not reply twice. For YouTube it is kept no longer than 30 days.</li>
 <li>Analytics numbers for our own videos and posts (which contain no data about other people) are kept as long as we need them for our channel reports, while our access remains authorized. YouTube statistics are checked at least every 30 days and removed from our computer, including from our reports, if access is revoked or the video is deleted. Older backup copies of those reports expire as described above.</li>
+<li>The upload program's own records are kept on our own computer and left out of the backup. Our own work notes, such as our upload sheets and our list of published videos, are in the backup. Information the program receives from YouTube about our videos (video ID, status and the details it reads back) is refreshed or deleted within 30 days. If we end the program's access in the program itself, it is deleted within 7 days; if we end it on Google's security page, within 30 days. We keep only our own record that a file was sent (one-way codes made from our file and from the video ID, our episode code, the time and our confirmation), so that the same video is not uploaded twice.</li>
 </ul>
 
 <h2>4. Sharing</h2>
 <p>We share data only with the service providers named in this section, and only for the purposes given here.</p>
 <p><strong>Comments.</strong> To draft a reply, the text of a single comment (and our video title) is sent to the Anthropic Claude API, an AI service located outside Thailand. Before sending, we remove handles, channel or profile IDs and links from the text; commenter names are never sent. For comments we use only Anthropic's business API, never a consumer chat app. Under Anthropic's Commercial Terms, Anthropic acts as our data processor and may not train its models on this content; under its published policy it deletes API inputs and outputs within 30 days, except where content is flagged for a usage-policy violation. Transfers outside Thailand rely on the standard contractual clauses in Anthropic's Data Processing Addendum.</p>
 <p><strong>Statistics.</strong> We run the tool with the help of Claude Code, an AI assistant from Anthropic. It may process statistics of our own videos and posts when we ask it to prepare our channel reports. Sign-in tokens are not given to it. Use of our chats for model training is turned off in the Claude account we use. Anthropic may still use content that its safety systems flag.</p>
+<p><strong>Uploads.</strong> The video, its details, cover and captions are sent to YouTube, where they become public at the time we choose. Claude Code may help us write the details and compare them with what was uploaded. It is not given sign-in tokens.</p>
 <p><strong>Backup.</strong> Google stores the backup described in section 3 in our Google Drive account.</p>
 
 <h2>5. Google and YouTube</h2>
@@ -87,6 +91,7 @@
 <li><strong>ผู้ควบคุมข้อมูล:</strong> Mitree Siribunjongsak ติดต่อ mitree.siribunjongsak@gmail.com</li>
 <li><strong>เก็บอะไร:</strong> สถิติของคลิปและโพสต์ของเราเอง ข้อความคอมเมนต์ใต้คลิปและโพสต์ของเรา รหัสคอมเมนต์ และเวลา ไม่เก็บชื่อหรือรหัสโปรไฟล์ของผู้คอมเมนต์</li>
 <li><strong>ใช้ทำอะไร:</strong> วัดผลช่อง และร่างคำตอบคอมเมนต์ ซึ่งเราอ่านและอนุมัติทุกข้อความก่อนโพสต์ ไม่ลบหรือซ่อนคอมเมนต์ ไม่ใช้ทำโฆษณา</li>
+<li><strong>อัปโหลดคลิป:</strong> เครื่องมืออัปโหลดคลิปของเราเอง กรอกข้อมูล และตั้งเวลาบนช่อง YouTube ของเราเอง หลังเรายืนยันทุกครั้ง บันทึกของเครื่องมืออยู่ในคอมพิวเตอร์ของเรา ไม่อยู่ในสำเนาสำรอง ส่วนบันทึกงานของเรา เช่น ใบอัปโหลดและรายการคลิปที่ลงแล้ว อยู่ในสำเนาสำรอง รหัสวิดีโอ สถานะ และค่าที่อ่านกลับจาก YouTube รีเฟรชหรือลบภายใน 30 วัน และลบเมื่อเลิกให้สิทธิ์ เก็บต่อเฉพาะบันทึกของเราเองว่าส่งไฟล์ใดไปแล้ว เพื่อไม่ให้อัปซ้ำ</li>
 <li><strong>ฐานทางกฎหมาย:</strong> ประโยชน์โดยชอบด้วยกฎหมาย (ม.24(5)) ในการตอบคอมเมนต์บนช่องของเราเอง</li>
 <li><strong>เก็บที่ไหน:</strong> ในคอมพิวเตอร์ของเราเอง และมีสำเนาสำรองของไฟล์งานใน Google Drive ของเรา ข้อมูลคอมเมนต์ ไฟล์สถิติที่เครื่องมือดึงมา และรหัสการเข้าสู่ระบบ (token) ไม่อยู่ในสำเนาสำรอง แต่รายงานและบันทึกงานของเราอยู่ในนั้น และอาจมีสถิติบางตัวของคลิปและโพสต์ของเราเอง เมื่อไฟล์ถูกแก้หรือลบ สำเนาเก่าจะอยู่ในที่สำรองไม่เกินราว 70 วัน แล้วอยู่ในถังขยะของ Google Drive ไม่เกิน 30 วัน</li>
 <li><strong>เก็บนานเท่าไร:</strong> คอมเมนต์จาก YouTube ลบภายใน 30 วัน คอมเมนต์จาก Facebook เก็บไม่เกิน 90 วัน แล้วล้างจากถังขยะภายในอีก 30 วัน</li>
